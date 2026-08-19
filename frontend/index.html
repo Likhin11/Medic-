@@ -7,18 +7,61 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-         <h1>Medic</h1>
-         <p>your healthcare companion</p>
+    <header class="navbar">
+        <div class="logo">Medic</div>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#services">Services</a>
+            <a href="#doctors">Doctors</a>  
+            <a href="#contact">Contact</a>  
+        </nav>
+         
     </header>
     <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="tag-line">YOUR health matters</p>
+                <h1>Your Health,<br>
+                    Our Priority</h1>
+                <p>simple and accessible healthcare services
+                    designed to put your health first.
+                </p>
 
-        <h2>Welcome to MedCare</h2>
-        <p>Healthcare information and services in one place.</p>
+                <button id="startBtn">Get Started</button>
+            </div>
+        </section>
+        <section id="services" class="services">
+            <h2>Our Services</h2>
+            <div class="service-container">
+                <div class="service-card">
+                    <h3>Consultation</h3>
+                    <p>Connect with healthcare professionals.</p>
+                </div>
+               <div class="service-card">
+                    <h3>Appointments</h3>
+                    <p>Request and manage your appointments.</p>
+                </div>
 
-        <button id="startBtn">Get Started</button>
+                <div class="service-card">
+                    <h3>AI Assistant</h3>
+                    <p>Get general health information through our AI assistant.</p>
+                </div>
+            </div>
+        </section>
+        <section id="doctors" class="doctors">
+            <h2>Our Doctors</h2>
+            <p>Professional healthcare support in one place.</p>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2>Contact MedCare</h2>
+            <p>We're here to help you navigate your healthcare journey.</p>
+        </section>
 
     </main>
+    <footer>
+        <p>© 2026 MedCare. All rights reserved</p>
+    </footer>
 
     <script src="script.js"></script>
     
